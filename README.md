@@ -24,6 +24,15 @@ Source: *school website*.
 
 ✨Discover more here✨: https://www.mines-stetienne.fr/en/about-us
 
+## Life to-dos
+
+| Done | To-do |
+|----------|---------|
+| `Visit` Copenhagen | `Meet` new people |
+| `Drink` a hot chocolate with marshmallows | Learn how to `draw` |
+| Wake up early to `witness` sunrise on the mountains | `Graduate` in engineering |
+
+
 ## Chess riddle
 
 <img width="450" height="450" alt="crack-the-code-chess-mistakes-puzzle-1" src="https://github.com/user-attachments/assets/957a21f1-cb8f-40b1-b49e-e2ae0b0fd6f7" />
@@ -34,13 +43,14 @@ Did you guess? ♔♕♖♗♘♙ <br>
 Qh2#
 </details>
 
-## Life to-dos
+## Another riddle
 
-| Done | To-do |
-|----------|---------|
-| `Visit` Copenhagen | `Meet` new people |
-| `Drink` a hot chocolate with marshmallows | Learn how to `draw` |
-| Wake up early to `witness` sunrise on the mountains | `Graduate` in engineering |
+**.--/..../-.--//-../---//----/../-.-./-.-/./-.//--./---//-/---//-/...././/-.-./../-././--/.-?**
+<details>
+  <summary>Answer here</summary>
+  For hentertainment
+</details>
+
 
 <!--
 **TMat24Git/TMat24Git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
