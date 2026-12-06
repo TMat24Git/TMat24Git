@@ -7,7 +7,7 @@ Welcome to my **GitHub profile**. Don't hesitate to *suggest corrections* or *wa
 ## Some information about me
 
 - 👩🏻‍💻 I’m currently ~~working in Dentistry~~ studying Computer Science.
-- 📚 I’m currently learning Bash.
+- 📚 I’m currently struggling with Java. Is someone willing to help me understand?
 - 👫🏻 I’m looking to collaborate on projects.
 - 🙋🏻‍♀️ I’m looking for help with C language.
 - 🇫🇷 Ask me about French language.
